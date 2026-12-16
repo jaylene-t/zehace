@@ -5,15 +5,15 @@
 ## Proje Hakkında
 **Zehace**, Spotify web arayüzünden esinlenilerek **HTML5**, **CSS3** ve temel düzey **JavaScript** ile geliştirilmiş özgün ve statiğe yakın bir müzik dinleme platformudur. Projede 5 farklı kategoride toplam **25 adet telifsiz (royalty-free)** şarkı yer almaktadır.
 
-- **Örnek Alınan Web Sitesi:** https://open.zehace.com
+- **Örnek Alınan Web Sitesi:** https://open.spotify.com
 
 ## Grup Üyeleri ve Görev Dağılımı
 
 | Grup Üyesi | Sorumlu Olduğu Bölümler |
 | :--- | :--- |
-| **Zekeriya Efe Bayram** | `index.html`, Zehace logosu, genel CSS3 sayfa düzeni (`css/style.css`) ve basit müzik çalar (`js/player.js`) |
-| **Ceylin Melenli** | `kategoriler.html`, `calma-listeleri.html`, 5 kategori ve 25 telifsiz şarkının düzenlenmesi |
-| **Havva Kahrıman** | `kitapligim.html`, `hakkimizda.html` ve iletişim/şarkı öneri formu |
+| **Zekeriya Efe Bayram (26120205015)** | `index.html`, Zehace logosu, genel CSS3 sayfa düzeni (`css/style.css`) ve basit müzik çalar (`js/player.js`) |
+| **Ceylin Melenli (26120205002)** | `kategoriler.html`, `calma-listeleri.html`, 5 kategori ve 25 telifsiz şarkının düzenlenmesi |
+| **Havva Kahrıman (26120205075)** | `kitapligim.html`, `hakkimizda.html` ve iletişim/şarkı öneri formu |
 
 ## Sayfalar (5 Adet HTML5 Sayfası)
 1. `index.html` — Ana Sayfa (Karşılama alanı, 5 kategori kartı ve öne çıkan 5 şarkı)
