@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zehace - Hakkımızda</title>
+  <link rel="icon" type="image/svg+xml" href="gorseller/zehace-logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sayfa-duzeni">
+
+    <aside class="yan-menu">
+      <a href="index.html" class="marka-alani">
+        <img src="gorseller/zehace-logo.svg" alt="Zehace Logo">
+        <span class="marka-adi">Zehace</span>
+      </a>
+
+      <nav>
+        <ul class="menu-listesi">
+          <li><a href="index.html" class="menu-link">Ana Sayfa</a></li>
+          <li><a href="kategoriler.html" class="menu-link">Kategoriler</a></li>
+          <li><a href="calma-listeleri.html" class="menu-link">Çalma Listeleri</a></li>
+          <li><a href="kitapligim.html" class="menu-link">Kitaplığım</a></li>
+          <li><a href="hakkimizda.html" class="menu-link aktif">Hakkımızda</a></li>
+        </ul>
+      </nav>
+
+      <hr class="menu-ayirici">
+
+      <div>
+        <p class="yan-baslik">Kategoriler</p>
+        <ul class="hizli-kategoriler">
+          <li><a href="kategoriler.html#pop">Pop</a></li>
+          <li><a href="kategoriler.html#elektronik">Elektronik</a></li>
+          <li><a href="kategoriler.html#caz">Caz</a></li>
+          <li><a href="kategoriler.html#klasik">Klasik</a></li>
+          <li><a href="kategoriler.html#rock">Rock</a></li>
+        </ul>
+      </div>
+
+      <div class="tema-kutu">
+        <p class="yan-baslik">Tema</p>
+        <div class="tema-butonlar">
+          <button type="button" class="tema-btn yesil" title="Yeşil" onclick="temaDegistir('yesil')"></button>
+          <button type="button" class="tema-btn pembe" title="Pembe" onclick="temaDegistir('pembe')"></button>
+          <button type="button" class="tema-btn mavi" title="Mavi" onclick="temaDegistir('mavi')"></button>
+          <button type="button" class="tema-btn sari" title="Sarı" onclick="temaDegistir('sari')"></button>
+          <button type="button" class="tema-btn mor" title="Mor" onclick="temaDegistir('mor')"></button>
+          <button type="button" class="tema-btn karisik" title="Pembe + Mor + Mavi" onclick="temaDegistir('karisik')"></button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="ana-alan">
+
+      <header class="ust-bar">
+        <h1>Hakkımızda</h1>
+      </header>
+
+      <main class="icerik">
+
+        <section class="giris-kutu">
+          <h2>Proje Hakkında</h2>
+          <p>
+            Zehace, Web Teknolojileri dersi kapsamında 3 kişilik grup ödevi olarak
+            Spotify web sitesinden esinlenerek HTML5, CSS3 ve temel JavaScript ile hazırlanmıştır.
+          </p>
+          <p>
+            Örnek alınan site: <strong>https://open.zehace.com</strong><br>
+            Şarkı kaynağı: Kevin MacLeod (incompetech.com) - CC BY 4.0
+          </p>
+        </section>
+
+        <!-- Grup uyeleri -->
+        <section class="bolum">
+          <div class="bolum-baslik">
+            <h2>Grup Üyeleri</h2>
+          </div>
+
+          <div class="ekip-izgara">
+            <article class="ekip-karti">
+              <h3>Zekeriya Efe Bayram</h3>
+              <div class="ekip-rol">Ana Sayfa, Logo, CSS ve Müzik Çalar</div>
+              <p>index.html sayfası, Zehace logosu, style.css düzeni ve player.js müzik çalar kodları.</p>
+            </article>
+
+            <article class="ekip-karti">
+              <h3>Ceylin Melenli</h3>
+              <div class="ekip-rol">Kategoriler ve Şarkı Arşivi</div>
+              <p>kategoriler.html, calma-listeleri.html sayfaları ve 5 kategorideki şarkı klasörleri.</p>
+            </article>
+
+            <article class="ekip-karti">
+              <h3>Havva Kahrıman</h3>
+              <div class="ekip-rol">Kitaplığım, Hakkımızda ve İletişim Formu</div>
+              <p>kitapligim.html, hakkimizda.html sayfaları ve iletişim/şarkı öneri formunun hazırlanması.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Iletisim formu -->
+        <section class="bolum">
+          <div class="bolum-baslik">
+            <h2>İletişim ve Şarkı Önerisi</h2>
+          </div>
+
+          <form id="iletisim-formu" class="form-kutu">
+            <div class="form-grup">
+              <label for="ad-soyad">Ad Soyad</label>
+              <input type="text" id="ad-soyad" required>
+            </div>
+
+            <div class="form-grup">
+              <label for="eposta">E-posta</label>
+              <input type="email" id="eposta" required>
+            </div>
+
+            <div class="form-grup">
+              <label for="kategori-sec">Kategori</label>
+              <select id="kategori-sec">
+                <option value="pop">Pop</option>
+                <option value="elektronik">Elektronik</option>
+                <option value="caz">Caz</option>
+                <option value="klasik">Klasik</option>
+                <option value="rock">Rock</option>
+              </select>
+            </div>
+
+            <div class="form-grup">
+              <label for="mesaj">Mesajınız</label>
+              <textarea id="mesaj" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="ana-buton">Gönder</button>
+            <p id="form-sonuc" class="bilgi-mesaji"></p>
+          </form>
+        </section>
+
+      </main>
+
+      <footer class="alt-bilgi">
+        <div class="alt-bilgi-icerik">
+          <p>© 2026 Zehace | Müzikler: Kevin MacLeod (CC BY 4.0)</p>
+          <div class="alt-bilgi-linkler">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="kategoriler.html">Kategoriler</a>
+            <a href="calma-listeleri.html">Çalma Listeleri</a>
+            <a href="kitapligim.html">Kitaplığım</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <div class="alt-calici">
+    <div class="calici-sol">
+      <img id="calici-kapak" src="gorseller/zehace-logo.svg" alt="Kapak">
+      <div>
+        <div id="calici-ad" class="calici-ad">Zehace</div>
+        <div id="calici-sanatci" class="calici-sanatci">Müzik dinlemek için Kategoriler'e geçin</div>
+      </div>
+    </div>
+
+    <div class="calici-orta">
+      <div class="calici-kontroller">
+        <a href="kategoriler.html" class="kontrol-btn ana">Şarkılara Git</a>
+      </div>
+    </div>
+
+    <div class="calici-sag">
+      <span>Zehace</span>
+    </div>
+  </div>
+
+  <script src="js/player.js"></script>
+</body>
+</html>

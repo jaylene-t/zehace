@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bgPop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" rx="16" fill="url(#bgPop)"/>
+  <circle cx="240" cy="65" r="70" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="55" cy="245" r="90" fill="#000000" fill-opacity="0.15"/>
+  <g transform="translate(105, 85)" fill="#ffffff">
+    <path d="M25 85 V20 L85 5 V70" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="15" cy="85" r="14"/>
+    <circle cx="75" cy="70" r="14"/>
+  </g>
+  <text x="150" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">POP</text>
+</svg>

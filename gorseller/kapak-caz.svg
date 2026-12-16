@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <linearGradient id="bgCaz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" rx="16" fill="url(#bgCaz)"/>
+  <circle cx="150" cy="128" r="72" fill="#121212" fill-opacity="0.25"/>
+  <circle cx="150" cy="128" r="56" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity="0.8"/>
+  <circle cx="150" cy="128" r="36" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.5"/>
+  <circle cx="150" cy="128" r="14" fill="#ffffff"/>
+  <text x="150" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">CAZ</text>
+</svg>

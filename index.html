@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zehace - Ana Sayfa</title>
+  <link rel="icon" type="image/svg+xml" href="gorseller/zehace-logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sayfa-duzeni">
+
+    <!-- Sol menu -->
+    <aside class="yan-menu">
+      <a href="index.html" class="marka-alani">
+        <img src="gorseller/zehace-logo.svg" alt="Zehace Logo">
+        <span class="marka-adi">Zehace</span>
+      </a>
+
+      <nav>
+        <ul class="menu-listesi">
+          <li><a href="index.html" class="menu-link aktif">Ana Sayfa</a></li>
+          <li><a href="kategoriler.html" class="menu-link">Kategoriler</a></li>
+          <li><a href="calma-listeleri.html" class="menu-link">Çalma Listeleri</a></li>
+          <li><a href="kitapligim.html" class="menu-link">Kitaplığım</a></li>
+          <li><a href="hakkimizda.html" class="menu-link">Hakkımızda</a></li>
+        </ul>
+      </nav>
+
+      <hr class="menu-ayirici">
+
+      <div>
+        <p class="yan-baslik">Kategoriler</p>
+        <ul class="hizli-kategoriler">
+          <li><a href="kategoriler.html#pop">Pop</a></li>
+          <li><a href="kategoriler.html#elektronik">Elektronik</a></li>
+          <li><a href="kategoriler.html#caz">Caz</a></li>
+          <li><a href="kategoriler.html#klasik">Klasik</a></li>
+          <li><a href="kategoriler.html#rock">Rock</a></li>
+        </ul>
+      </div>
+
+      <div class="tema-kutu">
+        <p class="yan-baslik">Tema</p>
+        <div class="tema-butonlar">
+          <button type="button" class="tema-btn yesil" title="Yeşil" onclick="temaDegistir('yesil')"></button>
+          <button type="button" class="tema-btn pembe" title="Pembe" onclick="temaDegistir('pembe')"></button>
+          <button type="button" class="tema-btn mavi" title="Mavi" onclick="temaDegistir('mavi')"></button>
+          <button type="button" class="tema-btn sari" title="Sarı" onclick="temaDegistir('sari')"></button>
+          <button type="button" class="tema-btn mor" title="Mor" onclick="temaDegistir('mor')"></button>
+          <button type="button" class="tema-btn karisik" title="Pembe + Mor + Mavi" onclick="temaDegistir('karisik')"></button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Sag icerik -->
+    <div class="ana-alan">
+
+      <header class="ust-bar">
+        <h1>Ana Sayfa</h1>
+        <a href="kategoriler.html" class="ana-buton">Keşfetmeye Başla</a>
+      </header>
+
+      <main class="icerik">
+
+        <section class="giris-kutu">
+          <h2>Zehace'ye Hoş Geldin</h2>
+          <p>
+            Farklı türlerdeki telifsiz şarkıları kategorilere göre inceleyebilir,
+            istediğin parçayı doğrudan tarayıcı üzerinden dinleyebilirsin.
+          </p>
+          <div class="giris-butonlar">
+            <a href="kategoriler.html" class="ana-buton">Tüm Şarkılar</a>
+            <a href="calma-listeleri.html" class="ikincil-buton">Çalma Listeleri</a>
+          </div>
+        </section>
+
+        <!-- Kategoriler -->
+        <section class="bolum">
+          <div class="bolum-baslik">
+            <h2>Kategoriler</h2>
+            <a href="kategoriler.html">Tümünü gör</a>
+          </div>
+
+          <div class="kart-izgara">
+            <a href="kategoriler.html#pop" class="kart">
+              <img src="gorseller/kapak-pop.svg" alt="Pop">
+              <h3>Pop</h3>
+              <p>Hareketli ve neşeli parçalar</p>
+            </a>
+
+            <a href="kategoriler.html#elektronik" class="kart">
+              <img src="gorseller/kapak-elektronik.svg" alt="Elektronik">
+              <h3>Elektronik</h3>
+              <p>Synth ve modern ritimler</p>
+            </a>
+
+            <a href="kategoriler.html#caz" class="kart">
+              <img src="gorseller/kapak-caz.svg" alt="Caz">
+              <h3>Caz</h3>
+              <p>Sakin caz ve lounge müzikler</p>
+            </a>
+
+            <a href="kategoriler.html#klasik" class="kart">
+              <img src="gorseller/kapak-klasik.svg" alt="Klasik">
+              <h3>Klasik</h3>
+              <p>Piyano ve vals eserleri</p>
+            </a>
+
+            <a href="kategoriler.html#rock" class="kart">
+              <img src="gorseller/kapak-rock.svg" alt="Rock">
+              <h3>Rock</h3>
+              <p>Gitar ağırlıklı tempolu şarkılar</p>
+            </a>
+          </div>
+        </section>
+
+        <!-- Secme sarkilar -->
+        <section class="bolum">
+          <div class="bolum-baslik">
+            <h2>Öne Çıkan Şarkılar</h2>
+            <a href="kategoriler.html">Hepsini gör</a>
+          </div>
+
+          <div class="sarki-listesi">
+            <div class="sarki-baslik-satir">
+              <span>#</span>
+              <span>Şarkı</span>
+              <span>Kategori</span>
+              <span>Süre</span>
+              <span>İşlem</span>
+            </div>
+
+            <article class="sarki-satir" data-src="sarkilar/pop/morning.mp3" data-ad="Morning" data-sanatci="Kevin MacLeod" data-kapak="gorseller/kapak-pop.svg">
+              <span class="sarki-no">1</span>
+              <div class="sarki-bilgi">
+                <img src="gorseller/kapak-pop.svg" alt="Pop">
+                <div>
+                  <div class="sarki-ad">Morning</div>
+                  <div class="sarki-sanatci">Kevin MacLeod</div>
+                </div>
+              </div>
+              <span class="sarki-kategori">Pop</span>
+              <span class="sarki-sure">2:33</span>
+              <div class="sarki-islem">
+                <button type="button" class="cal-btn" onclick="sarkiSec(this)">Çal</button>
+                <button type="button" class="favori-btn" onclick="favoriDegistir(this)">♡</button>
+              </div>
+            </article>
+
+            <article class="sarki-satir" data-src="sarkilar/elektronik/voxel-revolution.mp3" data-ad="Voxel Revolution" data-sanatci="Kevin MacLeod" data-kapak="gorseller/kapak-elektronik.svg">
+              <span class="sarki-no">2</span>
+              <div class="sarki-bilgi">
+                <img src="gorseller/kapak-elektronik.svg" alt="Elektronik">
+                <div>
+                  <div class="sarki-ad">Voxel Revolution</div>
+                  <div class="sarki-sanatci">Kevin MacLeod</div>
+                </div>
+              </div>
+              <span class="sarki-kategori">Elektronik</span>
+              <span class="sarki-sure">2:10</span>
+              <div class="sarki-islem">
+                <button type="button" class="cal-btn" onclick="sarkiSec(this)">Çal</button>
+                <button type="button" class="favori-btn" onclick="favoriDegistir(this)">♡</button>
+              </div>
+            </article>
+
+            <article class="sarki-satir" data-src="sarkilar/caz/bossabossa.mp3" data-ad="BossaBossa" data-sanatci="Kevin MacLeod" data-kapak="gorseller/kapak-caz.svg">
+              <span class="sarki-no">3</span>
+              <div class="sarki-bilgi">
+                <img src="gorseller/kapak-caz.svg" alt="Caz">
+                <div>
+                  <div class="sarki-ad">BossaBossa</div>
+                  <div class="sarki-sanatci">Kevin MacLeod</div>
+                </div>
+              </div>
+              <span class="sarki-kategori">Caz</span>
+              <span class="sarki-sure">2:47</span>
+              <div class="sarki-islem">
+                <button type="button" class="cal-btn" onclick="sarkiSec(this)">Çal</button>
+                <button type="button" class="favori-btn" onclick="favoriDegistir(this)">♡</button>
+              </div>
+            </article>
+
+            <article class="sarki-satir" data-src="sarkilar/klasik/water-lily.mp3" data-ad="Water Lily" data-sanatci="Kevin MacLeod" data-kapak="gorseller/kapak-klasik.svg">
+              <span class="sarki-no">4</span>
+              <div class="sarki-bilgi">
+                <img src="gorseller/kapak-klasik.svg" alt="Klasik">
+                <div>
+                  <div class="sarki-ad">Water Lily</div>
+                  <div class="sarki-sanatci">Kevin MacLeod</div>
+                </div>
+              </div>
+              <span class="sarki-kategori">Klasik</span>
+              <span class="sarki-sure">2:24</span>
+              <div class="sarki-islem">
+                <button type="button" class="cal-btn" onclick="sarkiSec(this)">Çal</button>
+                <button type="button" class="favori-btn" onclick="favoriDegistir(this)">♡</button>
+              </div>
+            </article>
+
+            <article class="sarki-satir" data-src="sarkilar/rock/jerry-five.mp3" data-ad="Jerry Five" data-sanatci="Kevin MacLeod" data-kapak="gorseller/kapak-rock.svg">
+              <span class="sarki-no">5</span>
+              <div class="sarki-bilgi">
+                <img src="gorseller/kapak-rock.svg" alt="Rock">
+                <div>
+                  <div class="sarki-ad">Jerry Five</div>
+                  <div class="sarki-sanatci">Kevin MacLeod</div>
+                </div>
+              </div>
+              <span class="sarki-kategori">Rock</span>
+              <span class="sarki-sure">2:40</span>
+              <div class="sarki-islem">
+                <button type="button" class="cal-btn" onclick="sarkiSec(this)">Çal</button>
+                <button type="button" class="favori-btn" onclick="favoriDegistir(this)">♡</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="alt-bilgi">
+        <div class="alt-bilgi-icerik">
+          <p>© 2026 Zehace | Müzikler: Kevin MacLeod (CC BY 4.0)</p>
+          <div class="alt-bilgi-linkler">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="kategoriler.html">Kategoriler</a>
+            <a href="calma-listeleri.html">Çalma Listeleri</a>
+            <a href="kitapligim.html">Kitaplığım</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+          </div>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Alt muzik calar -->
+  <div class="alt-calici">
+    <div class="calici-sol">
+      <img id="calici-kapak" src="gorseller/zehace-logo.svg" alt="Kapak">
+      <div>
+        <div id="calici-ad" class="calici-ad">Şarkı seçilmedi</div>
+        <div id="calici-sanatci" class="calici-sanatci">-</div>
+      </div>
+    </div>
+
+    <div class="calici-orta">
+      <div class="calici-kontroller">
+        <button type="button" class="kontrol-btn" onclick="oncekiSarki()">Önceki</button>
+        <button type="button" id="oynat-btn" class="kontrol-btn ana" onclick="oynatDurdur()">Oynat</button>
+        <button type="button" class="kontrol-btn" onclick="sonrakiSarki()">Sonraki</button>
+      </div>
+      <div class="sure-satiri">
+        <span id="gecen-sure">0:00</span>
+        <input type="range" id="ilerleme-cubugu" min="0" max="100" value="0">
+        <span id="toplam-sure">0:00</span>
+      </div>
+    </div>
+
+    <div class="calici-sag">
+      <span>Ses</span>
+      <input type="range" id="ses-cubugu" min="0" max="100" value="80">
+    </div>
+
+    <audio id="ses-oynatici"></audio>
+  </div>
+
+  <script src="js/player.js"></script>
+</body>
+</html>
